@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Archivos
+Keywords=explorador;carpetas;
+Comment=Explora tus carpetas y archivos
+Exec=buzz-files
+Icon=system-file-manager

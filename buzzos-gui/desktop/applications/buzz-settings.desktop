@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Ajustes
+Keywords=configuración;panel de control;
+Comment=Aspecto, red, sonido, avisos, privacidad y todo lo demás
+Exec=buzz-settings
+Icon=preferences-system
+Categories=Settings;

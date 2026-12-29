@@ -1,0 +1,37 @@
+# ==========================================
+# Solo buzzos-gui y buzzos-shell
+# Lista blanca: ignora todo lo demas
+# ==========================================
+
+/*
+!/.gitignore
+!/README.md
+!/buzzos-gui/
+!/buzzos-shell/
+
+# --- basura de compilacion dentro de los dos proyectos ---
+buzzos-gui/target-dev/
+buzzos-gui/target-buzzos/
+buzzos-shell/target/
+.claude/
+__pycache__/
+node_modules/
+
+# --- binarios y objetos ---
+*.o
+*.so
+*.so.*
+*.a
+*.out
+*.elf
+*.bpk
+*.bapp
+
+# --- logs, temporales, sensible ---
+*.log
+logs/
+*.tmp
+*.swp
+keys/
+*.pem
+*.key

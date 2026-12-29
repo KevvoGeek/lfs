@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Escritorio remoto
+Exec=buzz-rdp
+Icon=preferences-desktop-remote-desktop
+NoDisplay=true

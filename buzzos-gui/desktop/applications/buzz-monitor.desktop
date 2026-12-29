@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Monitor
+Keywords=administrador de tareas;procesos;
+Comment=Procesos, rendimiento, usuarios y servicios
+Exec=buzz-monitor
+Icon=utilities-system-monitor
